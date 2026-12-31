@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+title: "СПІВБУТТЯ: Механіка сферичного поля"
+message: If you cite this work, please use the metadata below.
+type: book
+authors:
+  - family-names: Tyhyi
+    given-names: Tur
+version: "3.5"
+date-released: "2026-12-31"
+license: CC-BY-NC-ND-4.0
+url: https://github.com/tur-tyhyi/spivbuttya
+contact:
+  - email: spivbuttya@icloud.com
+keywords:
+  - Spivbuttya
+  - Співбуття
+  - field mechanics
+  - spherical thinking
+  - TURISM

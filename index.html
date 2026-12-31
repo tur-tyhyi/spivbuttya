@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>СПІВБУТТЯ — Тур Тихий</title>
+  <meta name="description" content="СПІВБУТТЯ: Механіка сферичного поля. Книга Тура Тихого.">
+  <meta property="og:title" content="СПІВБУТТЯ — Механіка сферичного поля">
+  <meta property="og:description" content="Сферична книга Тура Тихого. Відкрий з будь-якої точки.">
+  <meta property="og:type" content="book">
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="field" aria-hidden="true"></div>
+
+  <header class="bar">
+    <button type="button" class="ghost" id="toc-toggle" aria-expanded="false" aria-controls="toc">
+      Входи
+    </button>
+    <p class="mark">СПІВБУТТЯ</p>
+    <div class="lang">
+      <button type="button" class="ghost" id="lang-toggle">EN</button>
+      <button type="button" class="ghost" id="random-entry">
+        Увійти з будь-якої точки
+      </button>
+    </div>
+  </header>
+
+  <aside id="toc" class="toc" hidden>
+    <p class="toc-lead">Порядок — порядок написання, не читання.</p>
+    <nav id="toc-list"></nav>
+  </aside>
+
+  <main>
+    <article id="book" class="book">
+      <p class="loading">Поле збирається…</p>
+    </article>
+  </main>
+
+  <footer class="colophon">
+    <p>Тур Тихий · v3.5 · CC BY-NC-ND 4.0</p>
+    <p>
+      <a href="https://github.com/tur-tyhyi/spivbuttya">Source</a>
+      ·
+      <a id="plain-link" href="SPIVBUTTYA.md">Plain text</a>
+      ·
+      <a href="mailto:spivbuttya@icloud.com">spivbuttya@icloud.com</a>
+    </p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked@15.0.7/marked.min.js"></script>
+  <script src="reader.js"></script>
+</body>
+</html>
