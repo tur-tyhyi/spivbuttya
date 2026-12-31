@@ -142,23 +142,126 @@ main {
 
 .front {
   text-align: center;
-  padding: 3rem 0 4.5rem;
+  padding: 0 0 2rem;
   border-bottom: 1px solid var(--line);
-  margin-bottom: 3rem;
-}
-
-.front p {
-  margin: 0.35rem 0;
-  color: var(--muted);
-}
-
-.front p:first-child,
-.front strong {
+  margin-bottom: 3.5rem;
   color: var(--ink);
 }
 
-.front a {
+.front a,
+.support a {
   color: var(--gold);
+}
+
+.title-page,
+.epigraph,
+.closing-title,
+.finale {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.title-page {
+  min-height: calc(100vh - 7.5rem);
+  padding: 3.5rem 0 4.5rem;
+}
+
+.title-page .author {
+  margin: 0 0 1.8rem;
+  letter-spacing: 0.22em;
+  color: var(--gold);
+}
+
+.title-page .book-title {
+  margin: 0 0 1.5rem;
+  font-size: 2rem;
+  letter-spacing: 0.16em;
+}
+
+.title-page .subtitle {
+  margin: 0 0 3.4rem;
+  letter-spacing: 0.06em;
+}
+
+.title-page .meta {
+  margin: 0.45rem 0;
+  color: var(--muted);
+}
+
+.title-page .markline,
+.closing-title .markline,
+.support .markline {
+  margin-top: 3.2rem;
+  letter-spacing: 0.08em;
+  color: var(--gold);
+}
+
+.verse,
+.dedication,
+.support {
+  padding: 4.5rem 0 3.5rem;
+  text-align: center;
+}
+
+.book .verse p,
+.book .dedication p,
+.book .epigraph p,
+.book .support p,
+.book .closing-title p,
+.book .finale p {
+  margin: 0.18rem 0;
+  color: var(--ink);
+}
+
+.book .verse .stanza-end,
+.book .dedication .stanza-end,
+.book .support .stanza-end {
+  margin-bottom: 1.45rem;
+}
+
+.book .verse .formula-line,
+.book .dedication .formula-line {
+  margin: 0.12rem 0;
+}
+
+.book .verse .formula-start,
+.book .dedication .formula-start {
+  margin-top: 1.5rem;
+}
+
+.book .verse .formula-end,
+.book .dedication .formula-end {
+  margin-bottom: 1.5rem;
+}
+
+.book .verse .lead,
+.book .dedication .lead {
+  margin-top: 1.35rem;
+  margin-bottom: 1.15rem;
+}
+
+.book .verse .alone,
+.book .dedication .alone,
+.book .support .alone,
+.book .finale .alone {
+  margin: 1.7rem 0;
+}
+
+.epigraph {
+  min-height: 62vh;
+  padding: 4rem 0;
+}
+
+.dedication h2 {
+  margin: 0 0 2.2rem;
+  text-align: center;
+}
+
+.book .dedication .sign {
+  margin-top: 2.6rem;
 }
 
 .book h1 {
@@ -172,18 +275,37 @@ main {
 .book h2 {
   font-size: 1.28rem;
   font-weight: 600;
-  margin: 2.8rem 0 1rem;
+  margin: 3.4rem 0 1.15rem;
 }
 
 .book h3 {
   font-size: 1.08rem;
   font-weight: 600;
-  margin: 2rem 0 0.8rem;
+  margin: 2.3rem 0 0.95rem;
 }
 
-.book .front h1 {
-  margin: 0.4rem 0 1rem;
-  letter-spacing: 0.12em;
+.contents-title {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.contents-list {
+  list-style: none;
+  padding: 0;
+  margin: 1.6rem 0 2.4rem;
+}
+
+.contents-list li {
+  margin: 0.7rem 0;
+}
+
+.meta-line {
+  margin: 0.2rem 0 1.6rem;
+  color: var(--muted);
+}
+
+.axiom {
+  margin: 1.8rem 0;
 }
 
 .lang {
@@ -192,8 +314,29 @@ main {
 }
 
 .book p {
-  margin: 0 0 1rem;
+  margin: 0 0 1.15rem;
   white-space: pre-wrap;
+}
+
+.support,
+.closing-title,
+.finale {
+  text-align: center;
+}
+
+.closing-title,
+.finale {
+  min-height: 72vh;
+  padding: 4rem 0;
+}
+
+.closing-title .meta,
+.closing-title em {
+  color: var(--muted);
+}
+
+.book .finale p:last-child {
+  margin-top: 2.8rem;
 }
 
 .book a {
